@@ -14,13 +14,6 @@ jobs:
     permissions:
       contents: write
     steps:
-      - name: Generate arcade contribution graphs
-        uses: abozanona/pacman-contribution-graph@main
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          games: pacman,tetris
-          hide_month_labels: "true"
-
       - name: Generate contribution snake
         uses: Platane/snk@v3
         with:
