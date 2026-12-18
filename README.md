@@ -14,19 +14,6 @@
   <img src="https://img.shields.io/badge/Open%20Source-ff6b9d?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="Open Source" />
 </p>
 
-<!-- ═══════════════════ WHOAMI ═══════════════════ -->
-## ⚡ Whoami
-
-```yaml
-name:        Lean
-role:        Software Engineer & Bot Developer
-location:    Indonesia
-focus:       [ automation, ai-agents, scrapers, android-tooling ]
-stack:       [ Python, JavaScript, TypeScript, Lua, Shell, Node.js ]
-currently:   building unrestricted open-source tools for Termux & Android
-mindset:     ship fast, break nothing, automate everything
-```
-
 <!-- ═══════════════════ TECH STACK ═══════════════════ -->
 ## 🛠️ Tech Stack
 
@@ -41,14 +28,30 @@ mindset:     ship fast, break nothing, automate everything
   <img src="https://img.shields.io/badge/OpenCode-FF6B9D?style=for-the-badge&logo=openai&logoColor=white" alt="OpenCode" />
 </p>
 
-<!-- ═══════════════════ CONTRIBUTION SNAKE ═══════════════════ -->
-## 🐍 Contribution Snake
+<!-- ═══════════════════ ARCADE ═══════════════════ -->
+## 🕹️ Arcade
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/leangtg123-art/leangtg123-art/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/leangtg123-art/leangtg123-art/output/github-snake.svg" />
-    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/leangtg123-art/leangtg123-art/output/github-snake.svg" />
+    <img alt="Snake contribution game" src="https://raw.githubusercontent.com/leangtg123-art/leangtg123-art/output/github-snake-dark.svg" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/leangtg123-art/leangtg123-art/output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/leangtg123-art/leangtg123-art/output/pacman-contribution-graph.svg" />
+    <img alt="Pac-Man contribution game" src="https://raw.githubusercontent.com/leangtg123-art/leangtg123-art/output/pacman-contribution-graph-dark.svg" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/leangtg123-art/leangtg123-art/output/tetris-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/leangtg123-art/leangtg123-art/output/tetris-contribution-graph.svg" />
+    <img alt="Tetris contribution game" src="https://raw.githubusercontent.com/leangtg123-art/leangtg123-art/output/tetris-contribution-graph-dark.svg" />
   </picture>
 </p>
 
