@@ -1,4 +1,4 @@
-<p align="right">
+<p align="center">
   <img src="assets/discord-badge.svg" alt="Discord @leanianstudio" />
 </p>
 
