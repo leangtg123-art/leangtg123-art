@@ -15,6 +15,10 @@
   <img src="https://img.shields.io/badge/Discord-%40leanianstudio-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord @leanianstudio" />
 </p>
 
+<p align="center">
+  <img src="assets/star-counter.svg" width="440" alt="Total stars 19,827" />
+</p>
+
 <!-- ═══════════════════ TECH STACK ═══════════════════ -->
 ## 🛠️ Tech Stack
 
