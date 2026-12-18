@@ -12,6 +12,7 @@
   </a>
   <img src="https://img.shields.io/badge/Indonesia-ff6b9d?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Indonesia" />
   <img src="https://img.shields.io/badge/Open%20Source-ff6b9d?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="Open Source" />
+  <img src="https://img.shields.io/badge/Discord-%40leanianstudio-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord @leanianstudio" />
 </p>
 
 <!-- ═══════════════════ TECH STACK ═══════════════════ -->
