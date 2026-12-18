@@ -23,7 +23,7 @@
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="assets/tech-stack.svg?v=2" width="100%" alt="Tech stack" />
+  <img src="assets/tech-stack.svg?v=3" width="100%" alt="Tech stack" />
 </p>
 
 <p align="center">
