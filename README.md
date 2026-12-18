@@ -23,7 +23,7 @@
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,js,ts,nodejs,lua,bash,html,css,git,github,linux,androidstudio&theme=dark" alt="Tech stack" />
+  <img src="assets/tech-stack.svg" width="100%" alt="Tech stack" />
 </p>
 
 <p align="center">
